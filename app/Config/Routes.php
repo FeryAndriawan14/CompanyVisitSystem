@@ -1,15 +1,7 @@
 <?php
-//tes API DI POSTMAN//
- use App\Controllers\Tes;
-// //tes API DI POSTMAN//
 $routes->get('login', 'AuthController::login');
 $routes->post('auth', 'AuthController::auth');
 $routes->get('logout', 'AuthController::logout');
-
-//tes API DI POSTMAN//
-$routes->get('/ambil', [Tes::class, 'contohGet']);
-$routes->post('/kirim', [Tes::class, 'contohPost']);
-//tes API DI POSTMAN//
 
 $routes->group('', ['filter' => 'auth'], function($routes) {
     // Arahkan root ke dashboard
